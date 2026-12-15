@@ -59,8 +59,11 @@ SET XACT_ABORT ON;
             totalRecord = totalrow
         FROM (SELECT COUNT(DISTINCT customerSkuPackagingMaterialId) as totalrow FROM #packaging) g
 
-		SELECT customerSkuPackagingMaterialId, customerSkuId, productQty, packagingMaterialInvId, packagingSubCategory, 
-			packagingInventory, packagingMaterial, unitsPerpackagingMaterial, productQty, totalRecord
+		SELECT customerSkuPackagingMaterialId, customerSkuId, 
+			packagingMaterialInvId, packagingMaterial, 
+			packagingSubCategoryId, packagingSubCategory, 
+			packagingTypeId, packagingInventory, 
+			unitsPerpackagingMaterial, productQty, totalRecord
 		FROM #packaging
 		ORDER BY packagingMaterial
 
