@@ -9,8 +9,8 @@
 -- DATE			VERSION #	NAME		DESCRIPTION
 -- 2026-12-14	1.0			ZY Wong 	Initial
 -- ==========================================================================================
--- EXEC [SSP_LoadingRequest_InsertByFileLogConfirmation] 10444, 1, 1
-CREATE PROCEDURE [dbo].[SSP_LoadingRequest_InsertByFileLogConfirmation]
+-- EXEC [SSP_LoadingRequest_ConfirmTempLR] 10444, 1, 1
+CREATE PROCEDURE [dbo].[SSP_LoadingRequest_ConfirmTempLR]
 @lrHeaderId BIGINT,
 @userId INT,
 @isConfirm BIT
